@@ -1,0 +1,7 @@
+{
+  "name": "logging-middleware",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Reusable logging middleware for campus notification microservice",
+  "main": "index.js"
+}
